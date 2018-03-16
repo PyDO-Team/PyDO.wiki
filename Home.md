@@ -1,1 +1,1 @@
-Welcome to the PyDO wiki!
+Welcome to the PyDO wiki! This wiki serves as a way of explaining how the OTP server works internally, and how it can be used by an end user. Before using PyDO, we highly recommend having an understanding of how an OTP server works, this will make things much less difficult.
